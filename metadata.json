@@ -1,0 +1,6 @@
+{
+  "name": "DocuBox PDF",
+  "description": "Complete client-side PDF utility suite with 130+ tools to create, edit, organize, compress, convert, sign, compare, invoice, and secure PDFs locally in your browser.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
